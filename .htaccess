@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Redirect non-www to www over HTTPS (301 permanent redirect)
+RewriteCond %{HTTP_HOST} ^arthroserobotics\.com$ [NC]
+RewriteRule ^(.*)$ https://www.arthroserobotics.com/$1 [L,R=301]
